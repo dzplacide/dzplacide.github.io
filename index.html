@@ -163,6 +163,8 @@
   .sbtn.wa2{background:#25D366}.sbtn.mail{background:#475569}.sbtn.copy{background:var(--card);border:1px solid var(--line)}
   .sbtn.native{background:var(--accent);color:#04201c;display:none}
   .copied{font-size:.82rem;color:var(--accent);margin-top:10px;min-height:1.2em}
+  .repo{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-family:var(--mono);font-size:.85rem;color:var(--accent);border:1px solid rgba(45,212,191,.35);padding:7px 12px;border-radius:8px}
+  .repo:hover{text-decoration:none;background:rgba(45,212,191,.08)}
 </style>
 </head>
 <body>
@@ -220,8 +222,8 @@
     <div class="sec-title"><span class="num">01.</span><h2><span lang="fr">À propos</span><span lang="en">About me</span></h2></div>
     <div class="about">
       <div>
-        <p lang="fr">Pendant plus de dix ans, j'ai enseigné l'informatique et occupé le poste de chef de travaux dans des lycées techniques au Cameroun. J'y ai géré des laboratoires, des équipements et des équipes — et j'ai appris à expliquer clairement des notions techniques.</p>
-        <p lang="en">For more than ten years I taught computer science and served as head of technical studies (chef de travaux) in technical high schools in Cameroon. I managed labs, equipment and teams — and learned to explain technical concepts clearly.</p>
+        <p lang="fr">Pendant plus de dix ans, j'ai enseigné l'informatique et occupé le poste de chef de travaux dans des lycées techniques au Cameroun. J'y ai géré des laboratoires, des équipements et des équipes — et j'ai appris à expliquer clairement des notions techniques. Comme <strong>point focal de la digitalisation des enseignements</strong>, j'ai aussi mis en place le réseau et les outils numériques de mon établissement, et formé les enseignants à les utiliser.</p>
+        <p lang="en">For more than ten years I taught computer science and served as head of technical studies (chef de travaux) in technical high schools in Cameroon. I managed labs, equipment and teams — and learned to explain technical concepts clearly. As the school's <strong>digital transformation lead</strong>, I also set up its network and digital tools and trained teachers to use them.</p>
         <p lang="fr">Établi à Québec, je poursuis depuis janvier 2026 l'AEC <strong>Administration et sécurité des réseaux informatiques</strong> au Cégep Limoilou. Je cherche un <strong>stage</strong> où je pourrai mettre en pratique l'administration de serveurs, le soutien technique et la sécurité des réseaux.</p>
         <p lang="en">Now based in Québec City, I have been enrolled since January 2026 in the <strong>Network Administration and Security</strong> AEC program at Cégep Limoilou. I am looking for an <strong>internship</strong> in server administration, IT support and network security.</p>
         <p lang="fr">Ce qui me distingue : la rigueur de l'enseignant, la patience du dépannage méthodique et la fiabilité acquise sur le terrain, en entrepôt comme en classe.</p>
@@ -232,6 +234,7 @@
         <li><span class="k">🎓</span><span lang="fr">AEC Admin. et sécurité des réseaux — Cégep Limoilou (2026)</span><span lang="en">AEC Network Admin. &amp; Security — Cégep Limoilou (2026)</span></li>
         <li><span class="k">🎓</span><span lang="fr">Licence en informatique — Université de Yaoundé I</span><span lang="en">Bachelor's in Computer Science — University of Yaoundé I</span></li>
         <li><span class="k">🗣</span><span lang="fr">Français et anglais</span><span lang="en">French and English</span></li>
+        <li><span class="k">💡</span><span lang="fr">Point focal de la digitalisation des enseignements — Lycée technique de Magba</span><span lang="en">Digital transformation lead — Magba technical high school</span></li>
         <li><span class="k">🤝</span><span lang="fr">Bénévole — Mieux-Être des Immigrants</span><span lang="en">Volunteer — Mieux-Être des Immigrants</span></li>
       </ul>
     </div>
@@ -251,6 +254,7 @@
       </div>
       <p class="desc" lang="fr">Un vrai réseau d'entreprise miniature, monté avec du matériel physique, que j'utilise pour pratiquer et pour réaliser mes travaux de cours en conditions réelles.</p>
       <p class="desc" lang="en">A real small-business network built on physical hardware, which I use to practise and to complete my coursework in real conditions.</p>
+      <a class="repo" href="https://github.com/dzplacide/homelab" target="_blank" rel="noopener">⌥ <span lang="fr">Documentation, plan d'adressage et journal de bord sur GitHub →</span><span lang="en">Documentation, addressing plan and build log on GitHub →</span></a>
       <div class="cols">
         <div>
           <ul class="pts" lang="fr">
@@ -420,6 +424,41 @@ DC name    : srv-ub-dc1.samba.lan
       <div class="chips"><span class="chip">Active Directory</span><span class="chip">Server Core</span><span class="chip">GPO</span><span class="chip">DFS-R</span><span class="chip">PowerShell</span><span class="chip">DHCP / DNS</span><span class="chip">SCVMM</span></div>
     </article>
 
+    <!-- Digitalisation -->
+    <article class="feature">
+      <div class="head">
+        <h3><span lang="fr">Digitalisation d'un lycée technique</span><span lang="en">Digital transformation of a technical high school</span></h3>
+        <span class="badge"><span lang="fr">Point focal · Lycée technique de Magba, Cameroun</span><span lang="en">Lead · Magba technical high school, Cameroon</span></span>
+      </div>
+      <p class="desc" lang="fr">Comme point focal de la digitalisation des enseignements et de l'innovation technologique, j'ai mis en place l'infrastructure et les outils numériques de l'établissement, puis accompagné les enseignants dans leur adoption.</p>
+      <p class="desc" lang="en">As the school's lead for digital teaching and technological innovation, I set up its network infrastructure and digital tools, then helped teachers adopt them.</p>
+      <div class="cols">
+        <ul class="pts" lang="fr">
+          <li>Mise en place d'un <strong>réseau local filaire et sans fil (LAN/WLAN)</strong></li>
+          <li>Saisie des notes depuis n'importe quel poste avec <strong>Leader 7</strong></li>
+          <li>Supervision des écrans des élèves depuis un seul poste avec <strong>LanSchool</strong> et <strong>LiteManager</strong></li>
+          <li>Partage d'imprimante sur le réseau</li>
+        </ul>
+        <ul class="pts" lang="en">
+          <li>Deployed a <strong>wired and wireless local network (LAN/WLAN)</strong></li>
+          <li>Grade entry from any workstation with <strong>Leader 7</strong></li>
+          <li>Student screen monitoring from a single workstation with <strong>LanSchool</strong> and <strong>LiteManager</strong></li>
+          <li>Network printer sharing</li>
+        </ul>
+        <ul class="pts" lang="fr">
+          <li><strong>Formation des enseignants</strong> à ces outils numériques</li>
+          <li>Formation à la plateforme <strong>Epimexam</strong> d'inscription aux examens officiels</li>
+          <li>Gestion informatisée du personnel, des élèves et des bulletins</li>
+        </ul>
+        <ul class="pts" lang="en">
+          <li><strong>Trained teachers</strong> on these digital tools</li>
+          <li>Training on the <strong>Epimexam</strong> official exam registration platform</li>
+          <li>Computerized management of staff, students and report cards</li>
+        </ul>
+      </div>
+      <div class="chips"><span class="chip">LAN / WLAN</span><span class="chip">LanSchool</span><span class="chip">LiteManager</span><span class="chip">Leader 7</span><span class="chip">Epimexam</span><span class="chip"><span lang="fr">Formation des utilisateurs</span><span lang="en">User training</span></span></div>
+    </article>
+
     <div class="grid3">
       <div class="card">
         <div class="ico">// linux</div>
@@ -488,16 +527,28 @@ DC name    : srv-ub-dc1.samba.lan
         <p lang="en">Teamwork, rigour and reliability in a high-volume environment, alongside full-time studies.</p>
       </div>
       <div class="tl">
-        <div class="when">2013 — 2025</div>
-        <h3><span lang="fr">Enseignant en informatique et chef de travaux</span><span lang="en">Computer Science Teacher &amp; Head of Technical Studies</span></h3>
-        <div class="org"><span lang="fr">Lycées techniques, Cameroun</span><span lang="en">Technical high schools, Cameroon</span></div>
-        <p lang="fr">Enseignement de l'informatique, gestion des laboratoires et du matériel, coordination des travaux pratiques et encadrement d'équipes.</p>
-        <p lang="en">Taught computer science, managed computer labs and equipment, coordinated practical work and supervised staff.</p>
+        <div class="when"><span lang="fr">Sept. 2017 — sept. 2025</span><span lang="en">Sep 2017 — Sep 2025</span></div>
+        <h3><span lang="fr">Responsable de la cellule informatique et chef de travaux</span><span lang="en">Head of IT and Head of Technical Studies</span></h3>
+        <div class="org"><span lang="fr">Lycée technique de Magba, Cameroun</span><span lang="en">Magba technical high school, Cameroon</span></div>
+        <p lang="fr">Point focal de la digitalisation des enseignements et de l'innovation technologique : réseau LAN/WLAN, Leader 7, LanSchool et LiteManager, formation des enseignants. Direction des laboratoires et ateliers, encadrement des stagiaires, président de jury aux examens officiels.</p>
+        <p lang="en">Lead for digital teaching and technological innovation: LAN/WLAN network, Leader 7, LanSchool and LiteManager, teacher training. Managed labs and workshops, supervised interns, chaired official exam juries.</p>
+      </div>
+      <div class="tl">
+        <div class="when"><span lang="fr">Mars 2013 — sept. 2017</span><span lang="en">Mar 2013 — Sep 2017</span></div>
+        <h3><span lang="fr">Enseignant d'informatique</span><span lang="en">Computer Science Teacher</span></h3>
+        <div class="org"><span lang="fr">Lycée technique de Fundong, Cameroun</span><span lang="en">Fundong technical high school, Cameroon</span></div>
+        <p lang="fr">Enseignement de l'informatique, mentorat de futurs enseignants et conception de formations hybrides (présentiel et en ligne).</p>
+        <p lang="en">Taught computer science, mentored future teachers and designed blended (in-person and online) training.</p>
       </div>
       <div class="tl">
         <div class="when"><span lang="fr">Diplôme</span><span lang="en">Degree</span></div>
         <h3><span lang="fr">Licence en informatique</span><span lang="en">Bachelor's degree in Computer Science</span></h3>
         <div class="org"><span lang="fr">Université de Yaoundé I, Cameroun</span><span lang="en">University of Yaoundé I, Cameroon</span></div>
+      </div>
+      <div class="tl">
+        <div class="when"><span lang="fr">Diplôme</span><span lang="en">Degree</span></div>
+        <h3><span lang="fr">Diplôme de professeur de lycée d'enseignement technique, 2e grade (DIPET II)</span><span lang="en">Technical High School Teaching Diploma, 2nd grade (DIPET II)</span></h3>
+        <div class="org"><span lang="fr">ENSET de Bambili, Cameroun</span><span lang="en">ENSET Bambili, Cameroon</span></div>
       </div>
     </div>
   </section>
